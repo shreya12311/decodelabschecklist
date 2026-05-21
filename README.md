@@ -2,7 +2,7 @@
 ## 📖 Overview
 This project implements *Project 4: System Vulnerability Checklist, transitioning system audit practices from a legacy, reactive view to a **Proactive Blue Team Mindset*. Rather than treating security as a static perimeter product, this framework establishes security as a continuous diagnostic process.
 The tool actively automates host infrastructure risk assessments by systematically validating access controls, evaluating patching cadences, and identifying high-risk user habits before they can be exploited by an adversary.
-## ⚡ Key Features & Requirements Met
+## ⚡ Key Features & Requirements
 The core architecture maps directly to the three pillar requirements outlined in the project specification:
 ### 1. Weak Password Policy Audit
  * Parses string complexity using regex filters.
